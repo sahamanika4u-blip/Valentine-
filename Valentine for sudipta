@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sudipta ❤️</title>
+<style>
+html,body{margin:0;padding:0;font-family:"Poppins",Arial,sans-serif;scroll-behavior:smooth;}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px;}
+.hero{background:linear-gradient(135deg,#ff758c,#ff7eb3);color:white;}
+.note{background:linear-gradient(135deg,#fbc2eb,#a6c1ee);}
+.words{background:linear-gradient(135deg,#ffecd2,#fcb69f);}
+.moments{background:linear-gradient(135deg,#fddb92,#d1fdff);}
+.promise{background:linear-gradient(135deg,#ff9a9e,#fad0c4);color:white;}
+h1{font-size:48px;margin-bottom:10px;}
+h2{font-size:34px;}
+p{font-size:20px;max-width:800px;line-height:1.6;}
+.to{font-size:24px;font-weight:600;letter-spacing:1px;margin-bottom:15px;}
+button{margin-top:25px;padding:14px 30px;border:none;border-radius:30px;background:white;color:#ff4d6d;font-size:16px;cursor:pointer;}
+.heart{font-size:90px;animation:beat 1s infinite;}
+@keyframes beat{0%,100%{transform:scale(1);}50%{transform:scale(1.2);}}
+.nav{position:fixed;bottom:15px;background:white;padding:10px 16px;border-radius:30px;box-shadow:0 5px 20px rgba(0,0,0,0.2);} 
+.nav a{margin:0 8px;text-decoration:none;color:#ff4d6d;font-weight:600;}
+</style>
+</head>
+<body><section class="hero" id="home">
+  <div class="heart">❤️</div>
+  <div class="to">To: Sudipta</div>
+  <h1>Happy Valentine’s Day</h1>
+  <p>This letter is written from a place where feelings are honest and close.</p>
+  <button onclick="location.href='#note'">Read my heart ↓</button>
+</section><section class="note" id="note">
+  <h2>Just You 💌</h2>
+  <p>
+    Sudipta, some people quietly become everything.
+    In the middle of ordinary days, you became my comfort,
+    my calm, and the thought that stays.
+    This page exists to say what matters the most.
+  </p>
+</section><section class="words" id="words">
+  <h2>What I Feel ❤️</h2>
+  <p>
+    I love you — deeply, honestly, and without hesitation.
+    Not loudly, not for show, but in the way that stays,
+    in the way that chooses you every day.
+    You are the person my heart reaches for first.
+  </p>
+</section><section class="moments" id="moments">
+  <h2>Why You Mean Everything 🌹</h2>
+  <p>
+    It’s your presence, your warmth, the way you matter.
+    With you, things feel softer, safer, and real.
+    Loving you is not a moment — it’s my constant.
+  </p>
+</section><section class="promise" id="promise">
+  <h2>My Promise to You 💖</h2>
+  <p>
+    I love you the most, Sudipta.
+    More than words, more than days,
+    in every simple way that love is meant to be.
+    Today and always, my heart chooses you.
+  </p>
+</section><div class="nav">
+  <a href="#home">Start</a>
+  <a href="#note">Note</a>
+  <a href="#words">Feelings</a>
+  <a href="#moments">Why You</a>
+  <a href="#promise">Love</a>
+</div></body>
+</html>
